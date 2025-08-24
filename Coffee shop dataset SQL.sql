@@ -19,7 +19,7 @@ from csvcoffee;
 SELECT ROUND(SUM(unit_price*transaction_qty)/COUNT(DISTINCT transaction_id), 2) AS avg_transaction_value
 FROM csvcoffee;
 
--- sales by month not complete
+-- sales by month 
 select 
 	date_format(str_to_date(transaction_date, '%d-%m-%Y'), '%Y-%m') AS month,
     round(sum(unit_price*transaction_qty), 2) AS total_sales
